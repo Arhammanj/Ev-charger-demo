@@ -1,13 +1,6 @@
 # MH-PPO demo — Cooperative EV + BESS energy management
 
-A **small, runnable version** of the paper
-*"Cooperative Energy Management of Electric Vehicles and Battery Storage Using a
-Factorized Multi-Head Proximal Policy Optimization"* (IEEE TTE, 2026).
-
-It is **not** a full reproduction of the study (288 five-minute steps, 13 fixed
-sessions, real Griffith University profiles). It keeps the *idea and the
-mechanics* so you can read the code, run it in a couple of minutes, and see
-**what is actually happening** while it learns.
+.
 
 ---
 
@@ -60,12 +53,10 @@ its own objective?*
 ## Run it
 
 ```bash
-pip install torch numpy matplotlib
-python train.py --episodes 700
+pip install torch numpy m
 ```
 
 Useful flags: `--episodes N`, `--update-epochs E`, `--seed S`, `--out file.png`.
-
 ---
 
 ## What you should see
